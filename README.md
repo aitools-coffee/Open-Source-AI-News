@@ -44,6 +44,7 @@ Maintained by **[AITools.coffee](https://aitools.coffee)** &mdash; The Only Open
 | [AI Hustle](https://aihustle.beehiiv.com/) | Stay up to date with the latest news and developments in AI. |
 | [The Loz Letter](https://www.loz.ai/) | Insights and news into the wonderful world of AI. |
 | [Big Brain](https://www.bigbraindaily.com/) | Trending AI news, jobs, and tools delivered in 3 minutes per day. |
+| [AI Pulse](https://aipulsetoday.com/newsletter) | Free daily AI brief: the top stories with sources, new models and their API prices, AI security news and startup funding. |
 
 ## AI Tools & Product Discovery
 
