@@ -44,6 +44,7 @@ Maintained by **[AITools.coffee](https://aitools.coffee)** &mdash; The Only Open
 | [AI Hustle](https://aihustle.beehiiv.com/) | Stay up to date with the latest news and developments in AI. |
 | [The Loz Letter](https://www.loz.ai/) | Insights and news into the wonderful world of AI. |
 | [Big Brain](https://www.bigbraindaily.com/) | Trending AI news, jobs, and tools delivered in 3 minutes per day. |
+| [DiMing AI Daily](https://hi.superai.sbs/daily/) | A Chinese-language daily AI briefing by independent developer DiMing: model releases, price changes and tool updates, each with key numbers, primary sources and an editor's take. Free via RSS. |
 
 ## AI Tools & Product Discovery
 
